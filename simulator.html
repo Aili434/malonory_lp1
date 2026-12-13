@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malonory | 購入シミュレーター | あずましき、Japandi life</title>
+<meta name="description" content="Malonoryの2点購入10%OFFキャンペーン。購入金額を計算できるシミュレーター">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/simulator.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="index.html" class="logo">Malonory</a>
+  <button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="nav" id="nav">
+    <a href="index.html#concept">Concept</a>
+    <a href="index.html#sets">Set Style</a>
+    <a href="index.html#nordic">Nordic</a>
+    <a href="index.html#news">News</a>
+    <a href="index.html#shop">Shop</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero-simulator">
+    <div class="hero-simulator-inner">
+      <h1>購入シミュレーター</h1>
+      <p>2点購入で<strong>10%OFF</strong><br>お得な金額を計算しよう！</p>
+    </div>
+  </section>
+
+  <section class="section simulator-section">
+    <div class="inner">
+      <div class="simulator-container">
+        <!-- 商品選択エリア -->
+        <div class="product-selector">
+          <div class="selector-group">
+            <h3>商品1を選択</h3>
+            <select id="product1" class="product-select" aria-label="1番目の商品を選択">
+              <option value="">- 商品を選択してください -</option>
+              <option value="chair1">Söl（ソール）アーチウッドチェア - ¥48,000</option>
+              <option value="lamp1">Måne（モーネ）ドームランプ - ¥38,000</option>
+              <option value="cabinet1">Björk（ビョルク）キャビネット - ¥138,000</option>
+              <option value="set1">Serene Curve Set（セリーン カーブセット）- ¥268,000</option>
+              <option value="set2">Hygge Dining Set（ヒュッゲ ダイニングセット）- ¥310,000</option>
+              <option value="set3">Mellow Pink Set（メロウ ピンクセット）- ¥138,000</option>
+            </select>
+          </div>
+
+          <div class="selector-group">
+            <h3>商品2を選択</h3>
+            <select id="product2" class="product-select" aria-label="2番目の商品を選択">
+              <option value="">- 商品を選択してください -</option>
+              <option value="chair1">Söl（ソール）アーチウッドチェア - ¥48,000</option>
+              <option value="lamp1">Måne（モーネ）ドームランプ - ¥38,000</option>
+              <option value="cabinet1">Björk（ビョルク）キャビネット - ¥138,000</option>
+              <option value="set1">Serene Curve Set（セリーン カーブセット）- ¥268,000</option>
+              <option value="set2">Hygge Dining Set（ヒュッゲ ダイニングセット）- ¥310,000</option>
+              <option value="set3">Mellow Pink Set（メロウ ピンクセット）- ¥138,000</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 計算結果エリア -->
+        <div class="result-container" id="resultContainer" style="display: none;">
+          <h3>計算結果</h3>
+          
+          <div class="result-item">
+            <span class="result-label">商品1</span>
+            <span class="result-value" id="product1Name">-</span>
+            <span class="result-price" id="product1Price">¥0</span>
+          </div>
+
+          <div class="result-item">
+            <span class="result-label">商品2</span>
+            <span class="result-value" id="product2Name">-</span>
+            <span class="result-price" id="product2Price">¥0</span>
+          </div>
+
+          <div class="result-divider"></div>
+
+          <div class="result-summary">
+            <div class="summary-row">
+              <span>定価合計</span>
+              <span class="price-normal" id="priceNormal">¥0</span>
+            </div>
+            <div class="summary-row discount">
+              <span>割引額（10%OFF）</span>
+              <span class="price-discount" id="priceDiscount">-¥0</span>
+            </div>
+            <div class="summary-row total">
+              <span>お支払い合計</span>
+              <span class="price-total" id="priceTotal">¥0</span>
+            </div>
+          </div>
+
+          <div class="saving-message">
+            <p class="saving-amount" id="savingAmount">¥0お得！</p>
+            <p class="saving-text">2点購入で10%OFFキャンペーン適用中</p>
+          </div>
+
+          <a href="index.html#sets" class="cta-button">購入ページへ</a>
+        </div>
+
+        <!-- 初期メッセージ -->
+        <div class="initial-message" id="initialMessage">
+          <p>商品を2つ選択して、<br>お得な金額を確認しましょう！</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><p>&copy; 2026 Malonory. All rights reserved.</p></footer>
+
+<script src="js/script.js"></script>
+<script src="js/simulator.js"></script>
+</body>
+</html>
